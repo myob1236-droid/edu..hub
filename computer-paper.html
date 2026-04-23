@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Computer Studies Drawing Papers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="studytools.html">⬅ Back</a>
+</nav>
+
+<header>
+    <h1> 🟠 Computer Studies Exam Papers</h1>
+    <p>Click a paper to view / hide</p>
+</header>
+
+<div class="tool-section">
+
+    <!-- BUTTONS -->
+    <div class="card">
+        <button onclick="togglePaper('p1')">📘 Computer Studies paper 2024</button>
+        <div id="p1" class="paper" style="display:none;">
+            <iframe src="pdfs/computer-paper1.pdf" width="100%" height="500px"></iframe>
+        </div>
+    </div>
+
+    <div class="card">
+        <button onclick="togglePaper('p2')">📘 Computer Studies Paper 2023</button>
+        <div id="p2" class="paper" style="display:none;">
+            <iframe src="pdfs/computer-paper2.pdf" width="100%" height="500px"></iframe>
+        </div>
+    </div>
+
+    <div class="card">
+        <button onclick="togglePaper('p3')">📘 Computer Studies Paper 2022</button>
+        <div id="p3" class="paper" style="display:none;">
+            <iframe src="pdfs/computer-paper3.pdf" width="100%" height="500px"></iframe>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function togglePaper(id) {
+    let paper = document.getElementById(id);
+
+    if (paper.style.display === "block") {
+        paper.style.display = "none";
+    } else {
+        paper.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>

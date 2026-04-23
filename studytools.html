@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Year 13 Study Tools</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+	
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="studytools.html">Study Tools</a>
+    <a href="community.html">Community</a>
+    <a href="about.html">About Us</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>📚 Year 13 Study Tools</h1>
+    <p>Past Papers • Textbooks • Exam Preparation</p>
+</header>
+
+<!-- 📄 PAST PAPERS -->
+<div class="tool-section">
+
+    <h2>📄 Past Exam Papers</h2>
+   
+
+    <div class="card-grid">
+
+        <!-- MATHEMATICS BUTTON -->
+       
+		<a class="study-card" href="maths-papers.html">
+           <h3>🟢 Mathematics </h3>
+           <p>Vectors & Trignometry </p>
+       </a>
+
+        <a class="study-card" href="english-paper.html">
+            <h3>🔴 English</h3>
+            <p>Essays & Comprehension</p>
+        </a>
+
+        <a class="study-card" href="physics-papers.html">
+            <h3>🔵 Physics</h3>
+            <p>Mechanics & Mangetic Field</p>
+        </a>
+
+        <a class="study-card" href="computer-paper.html">
+            <h3>🟠 Computer Studies</h3>
+            <p>Programming & Systems</p>
+        </a>
+
+        <a class="study-card" href="td-paper.html">
+            <h3>⚫ Technical Drawing</h3>
+            <p>Orthographic & Isometric</p>
+        </a>
+
+    </div>
+</div>
+
+<!-- 📘 MATHS PAPERS (HIDDEN SECTION) -->
+<div id="mathsPapers" class="tool-section" style="display:none;">
+
+    <h2>📘 Mathematics Past Papers</h2>
+
+    <div class="card">
+        <h3>Paper 1</h3>
+        <iframe src="pdfs/maths-paper1.pdf" width="100%" height="500px"></iframe>
+    </div>
+
+    <div class="card">
+        <h3>Paper 2</h3>
+        <iframe src="pdfs/maths-paper2.pdf" width="100%" height="500px"></iframe>
+    </div>
+
+    <div class="card">
+        <h3>Paper 3</h3>
+        <iframe src="pdfs/maths-paper3.pdf" width="100%" height="500px"></iframe>
+    </div>
+
+</div>
+
+   <!-- 📚 TEXTBOOKS -->
+<div class="tool-section">
+
+    <h2>📚 Textbooks & Revision Notes</h2>
+
+    <div class="card-grid">
+
+          <a class="study-card" href="mathstxt.html">
+            <h3>🟢 Mathematics</h3>
+            <p>Textbook</p>
+        </a>
+
+        <a class="study-card" href="engtxt.html">
+            <h3>🔴 English</h3>
+            <p>FY13CE English Project Guide</p>
+        </a>
+
+        <a class="study-card" href="physics-txtbook.html">
+            <h3>🔵 Physics</h3>
+            <p>Lab Book & Textbook</p>
+        </a>
+
+
+         <a class="study-card" href="comptxt.html">
+            <h3>🟠 Computer Studies</h3>
+            <p> Textbook</p>
+        </a>
+
+         <a class="study-card" href="tdtxt.html">
+            <h3>⚫ Technical Drawing</h3>
+            <p>Workbook & Textbook</p>
+        </a>
+
+    </div>
+</div>
+
+<!-- 💡 STUDY TIPS -->
+<div class="tool-section">
+
+    <h2>💡 Study Tips for Year 13 Exams</h2>
+
+    <ul>
+        <li>Do past papers under timed conditions</li>
+        <li>Focus on weak topics first</li>
+        <li>Study in short 30–45 min sessions</li>
+        <li>Use active recall instead of rereading notes</li>
+        <li>Mark your answers using marking guides</li>
+        <li>Revise daily, not last minute</li>
+    </ul>
+
+</div>
+
+<!-- 🔝 BACK TO TOP BUTTON -->
+<button id="topBtn" onclick="topFunction()">↑</button>
+
+<!-- JAVASCRIPT -->
+<script>
+function showMaths() {
+    document.getElementById("mathsPapers").style.display = "block";
+}
+
+let topBtn = document.getElementById("topBtn");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 100) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+};
+
+function topFunction() {
+    document.documentElement.scrollTop = 0;
+}
+</script>
+
+</body>
+</html>
